@@ -101,3 +101,5 @@
 ||bids.ws^
 ! another from work computer (2026-11-19)
 ||cadent.com^
+! DoubleVerify an ad platform, provides "media verification" as well (2026-12-01)
+||dv.tech^
