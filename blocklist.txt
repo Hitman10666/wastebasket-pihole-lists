@@ -103,3 +103,5 @@
 ||cadent.com^
 ! DoubleVerify an ad platform, provides "media verification" as well (2026-12-01)
 ||dv.tech^
+! something from msn weather i think (2026-12-14)
+||genleads.com^
